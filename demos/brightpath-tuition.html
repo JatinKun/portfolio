@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BrightPath Tuition | Maths, Science and English for Classes 6 to 12 in Solan</title>
+<meta name="description" content="Small-batch tuition for classes 6 to 12 in Maths, Science and English. Book a free trial class on WhatsApp. Demo website by Jatin Kun Web Services.">
+<meta name="theme-color" content="#0f2547">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0f2547;--blue:#2457d6;--sun:#ffc233;--mist:#eef4ff;--paper:#fff;--line:#d9e3f7;--mute:#4a5b7a;--r:14px;--head:'Bricolage Grotesque',system-ui,sans-serif;--body:'Public Sans',system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--paper);color:var(--navy);font:16px/1.65 var(--body);overflow-x:hidden}
+img,svg{max-width:100%;display:block}a{color:inherit}
+h1,h2,h3{font-family:var(--head);line-height:1.08;margin:0}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.demo{background:var(--navy);color:#fff;font:13px system-ui;padding:8px 20px;display:flex;justify-content:space-between;gap:10px}.demo a{color:var(--sun)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--blue);color:#fff;font:600 1rem var(--body);text-decoration:none;padding:13px 24px;border-radius:999px;border:2px solid var(--blue);cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px);background:#1a43b0}
+.btn.alt{background:transparent;color:var(--navy);border-color:var(--navy)}.btn.alt:hover{background:var(--navy);color:#fff}
+.btn.wa{background:#1fa855;border-color:#1fa855}.btn.wa:hover{background:#188a46}
+/* header */
+.nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .in{display:flex;align-items:center;justify-content:space-between;min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;font:800 1.3rem var(--head);text-decoration:none}
+.menu{display:none;list-style:none;margin:0;padding:0;gap:24px;align-items:center}.menu a{text-decoration:none;font-weight:500;font-size:.95rem}.menu a:hover{color:var(--blue)}
+.burger{background:none;border:2px solid var(--line);border-radius:10px;width:44px;height:44px;font-size:1.3rem;cursor:pointer;color:var(--navy)}
+.menu.open{display:flex;flex-direction:column;align-items:stretch;position:absolute;left:0;right:0;top:100%;background:#fff;padding:12px 20px 20px;border-bottom:1px solid var(--line);gap:4px}.menu.open a{padding:10px 0}
+@media(min-width:860px){.burger{display:none}.menu{display:flex}}
+/* hero */
+.hero{background:linear-gradient(180deg,var(--mist),#fff);padding:44px 0 56px}
+.hero .wrap{display:grid;gap:32px;align-items:center}
+.hero h1{font-size:clamp(2.3rem,7.5vw,3.9rem);letter-spacing:-.02em;margin-bottom:16px;animation:rise .7s both}
+.hero p{max-width:50ch;color:var(--mute);font-size:1.08rem;margin:0 0 24px;animation:rise .7s .1s both}
+.cta{display:flex;gap:12px;flex-wrap:wrap;animation:rise .7s .2s both}
+.chips{display:flex;gap:10px;flex-wrap:wrap;list-style:none;padding:0;margin:26px 0 0}.chips li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.88rem;font-weight:500}
+.art{border-radius:28px;overflow:hidden;border:1px solid var(--line);box-shadow:0 18px 40px rgba(15,37,71,.12);background:#dfe9ff}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media(min-width:860px){.hero{padding:64px 0 76px}.hero .wrap{grid-template-columns:1.05fr .95fr}}
+/* sections */
+section{padding:60px 0}.alt-bg{background:var(--mist)}
+.sh{max-width:60ch;margin-bottom:30px}.sh h2{font-size:clamp(1.8rem,5vw,2.5rem);margin-bottom:10px}.sh p{margin:0;color:var(--mute)}
+.grid{display:grid;gap:18px}@media(min-width:760px){.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}.g2{grid-template-columns:1fr 1fr}}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px;transition:box-shadow .2s,border-color .2s}
+@media(hover:hover){.card:hover{box-shadow:0 12px 28px rgba(15,37,71,.1);border-color:#b9ccf3}}
+.card h3{font-size:1.35rem;margin:12px 0 6px}.card p{margin:0;color:var(--mute);font-size:.97rem}
+.ico{width:48px;height:48px;border-radius:12px;background:var(--mist);display:grid;place-items:center}
+.tag{display:inline-block;margin-top:12px;background:var(--sun);color:var(--navy);font-weight:600;font-size:.82rem;border-radius:999px;padding:3px 12px}
+.steps{counter-reset:s;list-style:none;margin:0;padding:0}.steps li{counter-increment:s;position:relative;padding-top:54px}
+.steps li::before{content:counter(s);position:absolute;top:0;left:0;width:40px;height:40px;border-radius:50%;background:var(--navy);color:var(--sun);display:grid;place-items:center;font:800 1.1rem var(--head)}
+.steps h3{font-size:1.2rem;margin-bottom:6px}.steps p{margin:0;color:var(--mute);font-size:.96rem}
+.fees{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.row{display:flex;justify-content:space-between;gap:14px;padding:16px 20px;border-top:1px solid var(--line)}.row:first-child{border-top:0}.row b{font-family:var(--head);font-size:1.15rem;white-space:nowrap}.row small{display:block;color:var(--mute)}
+.note{font-size:.85rem;color:var(--mute);margin:12px 0 0}
+.rev{position:relative}.rev q{display:block;quotes:none;font-style:italic}.rev small{display:block;margin-top:10px;color:var(--mute)}
+.badge{position:absolute;top:12px;right:12px;background:var(--mist);border:1px solid var(--line);font-size:.72rem;font-weight:600;padding:2px 10px;border-radius:999px}
+details{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:0 20px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600;padding:16px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.4rem;line-height:1;color:var(--blue)}details[open] summary::after{content:"\2212"}details p{margin:0 0 16px;color:var(--mute)}
+/* form */
+.formwrap{display:grid;gap:24px}@media(min-width:860px){.formwrap{grid-template-columns:.9fr 1.1fr;align-items:start}}
+form{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px}
+label{display:block;font-weight:600;font-size:.93rem;margin-bottom:4px}
+input,select,textarea{width:100%;padding:12px 14px;border-radius:10px;border:1.5px solid #b8c6e4;font:inherit;color:var(--navy);background:#fff;margin-bottom:4px}
+input:focus,select:focus,textarea:focus{border-color:var(--blue);outline:0;box-shadow:0 0 0 3px #2457d633}
+.f{margin-bottom:14px}.err{display:none;color:#b3261e;font-size:.85rem;font-weight:500}.f.bad .err{display:block}.f.bad input,.f.bad select{border-color:#b3261e}
+.two{display:grid;gap:14px}@media(min-width:520px){.two{grid-template-columns:1fr 1fr}}
+.ct p{margin:0 0 6px}.ct .card{margin-bottom:14px}
+footer{background:var(--navy);color:#cdd9f2;padding:36px 0 96px;font-size:.92rem}
+footer .wrap{display:grid;gap:18px}@media(min-width:760px){footer .wrap{grid-template-columns:2fr 1fr 1fr}}
+footer b{color:#fff;display:block;margin-bottom:6px;font-family:var(--head);font-size:1.05rem}footer a{display:block;text-decoration:none;padding:2px 0}footer a:hover{color:var(--sun)}
+.fab{position:fixed;right:16px;bottom:16px;z-index:9;background:#1fa855;color:#fff;text-decoration:none;font-weight:600;padding:13px 20px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.28)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="demo"><span>Demo site by Jatin Kun Web Services</span><a href="../index.html#work">Back to portfolio</a></div>
+<header class="nav"><div class="wrap in">
+<a class="logo" href="#top" aria-label="BrightPath Tuition home"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#0f2547"/><path d="M7 24 L17 8 L27 24" fill="none" stroke="#ffc233" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="17" cy="24" r="2.6" fill="#fff"/></svg>BrightPath</a>
+<button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu">&#9776;</button>
+<ul class="menu" id="menu"><li><a href="#courses">Courses</a></li><li><a href="#method">Method</a></li><li><a href="#fees">Fees</a></li><li><a href="#faq">FAQs</a></li><li><a href="#contact">Contact</a></li><li><a class="btn" href="#trial">Book a Free Trial</a></li></ul>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+<div><h1>Learn it once. Get it right.</h1>
+<p>Small batches for classes 6 to 12 in Maths, Science and English, so every student gets time to ask, practise and understand.</p>
+<div class="cta"><a class="btn" href="#trial">Book a Free Trial</a><a class="btn alt" href="#courses">Explore Courses</a></div>
+<ul class="chips"><li>Small batches</li><li>Classes 6 to 12</li><li>Free trial class</li></ul></div>
+<div class="art"><svg viewBox="0 0 480 400" role="img" aria-label="Illustration of a classroom with a blackboard, desk, books and a window">
+<rect width="480" height="400" fill="#dfe9ff"/><rect y="300" width="480" height="100" fill="#c9d8fb"/>
+<rect x="330" y="40" width="110" height="130" rx="8" fill="#fff" stroke="#0f2547" stroke-width="4"/><path d="M385 40v130M330 105h110" stroke="#0f2547" stroke-width="3"/><circle cx="360" cy="70" r="14" fill="#ffc233"/>
+<rect x="36" y="44" width="270" height="170" rx="10" fill="#17365f" stroke="#8a5a2b" stroke-width="10"/>
+<g stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".92"><path d="M62 90h90M62 118h60"/><path d="M200 160l40-60v60z"/><path d="M236 100v0M270 80l16 16m0-16l-16 16"/><path d="M180 78q12-14 24 0t24 0"/></g><text x="64" y="190" fill="#ffc233" font-family="Bricolage Grotesque,sans-serif" font-weight="800" font-size="22">a&#178; + b&#178; = c&#178;</text>
+<path d="M36 224h270" stroke="#8a5a2b" stroke-width="8"/><rect x="60" y="217" width="38" height="9" rx="3" fill="#fff"/>
+<rect x="60" y="288" width="300" height="16" rx="6" fill="#8a5a2b"/><rect x="80" y="304" width="12" height="70" fill="#6b4220"/><rect x="328" y="304" width="12" height="70" fill="#6b4220"/>
+<rect x="84" y="252" width="70" height="36" rx="4" fill="#2457d6"/><rect x="92" y="262" width="54" height="5" fill="#fff" opacity=".6"/><rect x="92" y="272" width="40" height="5" fill="#fff" opacity=".6"/>
+<rect x="104" y="228" width="70" height="24" rx="4" fill="#ffc233"/><rect x="216" y="262" width="26" height="26" rx="4" fill="#fff" stroke="#0f2547" stroke-width="3"/>
+<path d="M252 288l12-44 8 2-10 42z" fill="#e5534b"/><path d="M276 288l4-40 8 1-2 39z" fill="#2457d6"/>
+<path d="M410 380c-6-40-4-70 4-100 8 30 10 60 4 100z" fill="#2f9e68"/><path d="M392 380c-14-28-18-50-14-74 14 18 22 44 20 74z" fill="#3fb67a"/><rect x="392" y="370" width="40" height="30" rx="4" fill="#c06a3d"/></svg></div>
+</div></section>
+
+<section id="courses"><div class="wrap">
+<div class="sh"><h2>Subjects we teach</h2><p>Three core subjects, taught at the pace of the batch. Ask us on WhatsApp which topics are covered for your class.</p></div>
+<div class="grid g3">
+<article class="card"><div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2457d6" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5v14"/></svg></div><h3>Maths</h3><p>Concepts first, then practice. Arithmetic, algebra, geometry and more as your class syllabus needs.</p><span class="tag">Classes 6 to 12</span></article>
+<article class="card"><div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2457d6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/></svg></div><h3>Science</h3><p>Understand the idea behind each chapter, with diagrams and simple examples from daily life.</p><span class="tag">Classes 6 to 10</span></article>
+<article class="card"><div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2457d6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H4zM20 5h-6"/></svg></div><h3>English</h3><p>Reading, grammar and writing practice that builds confidence in class and in exams.</p><span class="tag">Classes 6 to 12</span></article>
+</div>
+<div class="sh" style="margin-top:44px"><h2>Classes offered</h2></div>
+<div class="grid g3">
+<div class="card"><h3>Classes 6 to 8</h3><p>Strong basics in Maths, Science and English. Morning and evening batches.</p></div>
+<div class="card"><h3>Classes 9 and 10</h3><p>Board-year focus with regular practice and doubt time. Morning and evening batches.</p></div>
+<div class="card"><h3>Classes 11 and 12</h3><p>Longer evening sessions for deeper study. Evening batch from 6:00 to 8:00 PM.</p></div>
+</div></div></section>
+
+<section id="method" class="alt-bg"><div class="wrap">
+<div class="sh"><h2>How a class works</h2><p>Every lesson follows the same simple routine, so students always know what to expect.</p></div>
+<ol class="steps grid g4">
+<li><h3>Learn</h3><p>The teacher explains the concept on the board with examples.</p></li>
+<li><h3>Practise</h3><p>Students solve questions in class while the teacher watches and helps.</p></li>
+<li><h3>Test</h3><p>Short regular tests check what has been understood.</p></li>
+<li><h3>Review</h3><p>Mistakes are discussed, doubts are cleared, then we move on.</p></li>
+</ol></div></section>
+
+<section id="fees"><div class="wrap formwrap" style="align-items:start">
+<div class="sh" style="margin:0"><h2>Batches and fees</h2><p>Pick the timing that suits your child's school day.</p><p class="note">Fees shown are sample figures for this demo.</p></div>
+<div class="fees">
+<div class="row"><span>Morning batch<small>7:00 to 8:30 AM</small></span><b>&#8377;800/month</b></div>
+<div class="row"><span>Evening batch<small>4:00 to 5:30 PM</small></span><b>&#8377;800/month</b></div>
+<div class="row"><span>Class 11 and 12<small>6:00 to 8:00 PM</small></span><b>&#8377;1,200/month</b></div></div>
+</div></section>
+
+<section class="alt-bg"><div class="wrap">
+<div class="sh"><h2>What parents and students say</h2><p>Sample feedback for this demo. Real reviews from your students and parents go here.</p></div>
+<div class="grid g3">
+<div class="card rev"><span class="badge">Sample</span><q>Small batch, so every doubt gets answered.</q><small>Student, Class 10</small></div>
+<div class="card rev"><span class="badge">Sample</span><q>The free trial class helped us decide quickly.</q><small>Parent, Class 7</small></div>
+<div class="card rev"><span class="badge">Sample</span><q>Clear explanations and regular practice.</q><small>Parent, Class 9</small></div>
+</div></div></section>
+
+<section id="faq"><div class="wrap" style="max-width:780px">
+<div class="sh"><h2>Questions parents ask</h2></div>
+<details><summary>How does the free trial class work?</summary><p>Fill in the form below or message us on WhatsApp. We will confirm a day and batch, and your child can attend one class before deciding.</p></details>
+<details><summary>Why small batches?</summary><p>Fewer students means the teacher can see each child's work and answer every doubt during the class.</p></details>
+<details><summary>Which batch should my child join?</summary><p>Classes 6 to 10 can choose morning or evening. Classes 11 and 12 have a separate evening batch.</p></details>
+<details><summary>How do I pay the monthly fee?</summary><p>Share your preferred way on WhatsApp and we will confirm the details with you.</p></details>
+</div></section>
+
+<section id="trial" class="alt-bg"><div class="wrap formwrap">
+<div class="sh" style="margin:0"><h2>Book a free trial class</h2><p>Tell us a little about the student. We will reply on WhatsApp with the batch timing.</p></div>
+<form id="form" novalidate>
+<div class="two"><div class="f"><label for="n">Student name</label><input id="n" autocomplete="name" placeholder="Full name"><span class="err">Please enter the student's name.</span></div>
+<div class="f"><label for="ph">Parent's phone</label><input id="ph" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10-digit mobile number"><span class="err">Enter a 10-digit mobile number.</span></div></div>
+<div class="two"><div class="f"><label for="c">Class</label><select id="c"><option value="">Select class</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option></select><span class="err">Please select a class.</span></div>
+<div class="f"><label for="s">Subject</label><select id="s"><option>Maths</option><option>Science</option><option>English</option><option>More than one</option></select></div></div>
+<div class="f"><label for="m">Message (optional)</label><textarea id="m" rows="3" placeholder="Preferred batch or any question"></textarea></div>
+<button class="btn wa" id="go" type="submit" style="width:100%">Send on WhatsApp</button></form>
+</div></section>
+
+<section id="contact"><div class="wrap formwrap ct">
+<div class="sh" style="margin:0"><h2>Talk to us</h2><p>The quickest way to reach us is WhatsApp. We reply to enquiries the same day.</p></div>
+<div><div class="card"><h3>WhatsApp</h3><p>+91 94187 60811</p><p style="margin-top:12px"><a class="btn wa" href="https://wa.me/919418760811?text=Hi%20BrightPath%2C%20I%20would%20like%20to%20know%20more%20about%20your%20classes.">Message BrightPath</a></p></div>
+<div class="card"><h3>Location</h3><p>Solan, Himachal Pradesh</p><p style="margin-top:12px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Solan+Himachal+Pradesh">View Solan on Google Maps</a></p></div></div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><div><b>BrightPath Tuition</b>Maths, Science and English for classes 6 to 12.<br><span style="opacity:.7">Demo concept for portfolio. Not a real tuition centre. Fees are sample figures.</span></div>
+<div><b>Explore</b><a href="#courses">Courses</a><a href="#method">Method</a><a href="#fees">Fees</a><a href="#faq">FAQs</a></div>
+<div><b>Contact</b><a href="https://wa.me/919418760811">WhatsApp</a><a href="#trial">Free trial</a><a href="../index.html#work">Back to portfolio</a></div></div></footer>
+<a class="fab" href="https://wa.me/919418760811?text=Hi%2C%20I%20saw%20your%20BrightPath%20Tuition%20demo%20and%20want%20a%20website%20like%20this" aria-label="Chat on WhatsApp">WhatsApp</a>
+
+<script>
+var $=function(i){return document.getElementById(i)},burger=$("burger"),menu=$("menu");
+burger.onclick=function(){var o=menu.classList.toggle("open");burger.setAttribute("aria-expanded",o);burger.setAttribute("aria-label",o?"Close menu":"Open menu")};
+menu.onclick=function(e){if(e.target.tagName==="A"){menu.classList.remove("open");burger.setAttribute("aria-expanded","false")}};
+function check(id,ok){var f=$(id).closest(".f");f.classList.toggle("bad",!ok);$(id).setAttribute("aria-invalid",!ok);return ok}
+$("form").onsubmit=function(e){e.preventDefault();
+var n=$("n").value.trim(),ph=$("ph").value.replace(/[\s-]/g,"").replace(/^(\+91|0)/,""),c=$("c").value;
+var a=check("n",n.length>=2),b=check("ph",/^[6-9]\d{9}$/.test(ph)),d=check("c",c!=="");
+if(!(a&&b&&d)){var first=document.querySelector(".f.bad input,.f.bad select");if(first)first.focus();return}
+var t="Hi, I want a free trial class for "+n+", Class "+c+" ("+$("s").value+"). Parent phone: "+ph+"."+($("m").value.trim()?"\nNote: "+$("m").value.trim():"");
+window.location.href="https://wa.me/919418760811?text="+encodeURIComponent(t)};
+</script>
+</body>
+</html>

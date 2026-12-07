@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rangoli Boutique | Suits, Sarees and Lehengas in Solan</title>
+<meta name="description" content="Ethnic wear boutique in Solan: anarkali suits, kurti sets, sarees and festive lehengas. Browse new designs and enquire on WhatsApp. Demo website by Jatin Kun Web Services.">
+<meta name="theme-color" content="#5e0f2a">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#5e0f2a;--wine2:#7d1a3d;--cream:#fbf4e9;--sand:#f0e3cf;--gold:#b08d4f;--ink:#2a1018;--mute:#6d5a58;--head:'Cormorant Garamond',Georgia,serif;--body:'Jost',system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.7 var(--body);overflow-x:hidden}
+svg{display:block;max-width:100%}a{color:inherit}h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1.05;margin:0}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.demo{background:#1c0a12;color:#f3e7d6;font:13px system-ui;padding:8px 20px;display:flex;justify-content:space-between;gap:10px}.demo a{color:#e6c98c}
+.btn{display:inline-block;background:var(--wine);color:var(--cream);font:500 .95rem var(--body);letter-spacing:.04em;text-decoration:none;padding:12px 26px;border:1.5px solid var(--wine);border-radius:2px;cursor:pointer;transition:background .2s,color .2s}
+.btn:hover{background:var(--cream);color:var(--wine)}.btn.out{background:transparent;color:var(--wine)}.btn.out:hover{background:var(--wine);color:var(--cream)}
+.btn.sm{padding:8px 18px;font-size:.88rem}
+/* header */
+.nav{position:sticky;top:0;z-index:10;background:var(--cream);border-bottom:1px solid #e4d3b8}
+.nav .in{display:flex;align-items:center;justify-content:space-between;min-height:66px}
+.logo{font:700 1.9rem var(--head);color:var(--wine);text-decoration:none;letter-spacing:.02em}.logo small{display:block;font:400 .62rem var(--body);letter-spacing:.3em;color:var(--gold);margin-top:-4px}
+.menu{display:none;list-style:none;margin:0;padding:0;gap:30px;align-items:center}.menu a{text-decoration:none;font-size:.95rem;position:relative}.menu a:not(.btn)::after{content:"";position:absolute;left:0;bottom:-3px;height:1px;width:0;background:var(--gold);transition:width .25s}.menu a:not(.btn):hover::after{width:100%}
+.burger{background:none;border:1.5px solid var(--gold);width:44px;height:44px;font-size:1.3rem;cursor:pointer;color:var(--wine)}
+.menu.open{display:flex;flex-direction:column;align-items:stretch;gap:0;position:absolute;left:0;right:0;top:100%;background:var(--cream);padding:8px 20px 18px;border-bottom:1px solid #e4d3b8}.menu.open a{padding:11px 0}
+@media(min-width:860px){.burger{display:none}.menu{display:flex}}
+/* hero */
+.hero{background:linear-gradient(135deg,var(--wine),#3d0819);color:var(--cream);overflow:hidden}
+.hero .wrap{display:grid;gap:26px;padding-top:44px;padding-bottom:0;align-items:end}
+.hero h1{font-size:clamp(2.6rem,9vw,5rem);margin-bottom:16px;max-width:12ch;animation:rise .8s both}
+.hero p{max-width:44ch;color:#ecd9d2;margin:0 0 26px;animation:rise .8s .12s both}
+.hero .btn{background:var(--gold);border-color:var(--gold);color:#2a1018}.hero .btn:hover{background:transparent;color:var(--cream)}.hero .btn.out{background:transparent;color:var(--cream);border-color:#d9b6c0}.hero .btn.out:hover{background:var(--cream);color:var(--wine)}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;padding-bottom:44px;animation:rise .8s .22s both}
+.hero .arch{width:min(100%,380px);margin:0 auto;border-radius:190px 190px 0 0;overflow:hidden;border:2px solid var(--gold);border-bottom:0}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media(min-width:860px){.hero .wrap{grid-template-columns:1.1fr .9fr;padding-top:70px}.hero .cta{padding-bottom:70px}}
+/* sections */
+section{padding:64px 0}.sh{text-align:center;margin-bottom:30px}.sh h2{font-size:clamp(2rem,6vw,3rem);color:var(--wine)}.sh p{margin:8px auto 0;color:var(--mute);max-width:52ch}
+.orn{display:flex;align-items:center;justify-content:center;gap:12px;color:var(--gold);margin-top:8px}.orn i{display:block;width:60px;height:1px;background:var(--gold)}
+.tools{display:flex;gap:12px;justify-content:space-between;align-items:center;flex-wrap:wrap;margin-bottom:26px}
+.chipsrow{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;max-width:100%;scrollbar-width:none}.chipsrow::-webkit-scrollbar{display:none}
+.chip{flex:none;background:transparent;border:1px solid #cdb893;color:var(--ink);padding:8px 18px;border-radius:999px;font:500 .9rem var(--body);cursor:pointer;transition:background .2s}
+.chip:hover{background:var(--sand)}.chip[aria-pressed=true]{background:var(--wine);color:var(--cream);border-color:var(--wine)}
+.tools select{padding:9px 14px;border:1px solid #cdb893;background:var(--cream);font:inherit;color:var(--ink);border-radius:2px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px 14px}@media(min-width:860px){.grid{grid-template-columns:repeat(3,1fr);gap:34px 24px}}
+.prod{display:flex;flex-direction:column}
+.img{border-radius:160px 160px 4px 4px;overflow:hidden;background:var(--sand);border:1px solid #e4d3b8;aspect-ratio:4/5;transition:transform .35s}
+.img svg{width:100%;height:100%}
+@media(hover:hover){.prod:hover .img{transform:translateY(-4px)}}
+.cat{font-size:.78rem;letter-spacing:.12em;color:var(--gold);margin-top:12px}
+.prod h3{font-size:1.35rem;margin:2px 0}.price{font-weight:500;margin-bottom:12px}
+.prod .btn{margin-top:auto;align-self:flex-start}
+.empty{grid-column:1/-1;text-align:center;color:var(--mute)}
+.feat{background:var(--sand)}.fgrid{display:grid;gap:26px;text-align:center}@media(min-width:760px){.fgrid{grid-template-columns:repeat(3,1fr)}}
+.fgrid h3{font-size:1.6rem;color:var(--wine);margin:10px 0 6px}.fgrid p{margin:0;color:var(--mute)}
+.visit{background:var(--wine);color:var(--cream)}.visit .box{display:grid;gap:22px;align-items:center}@media(min-width:760px){.visit .box{grid-template-columns:1.2fr 1fr}}
+.visit h2{font-size:clamp(2rem,6vw,3rem)}.visit p{margin:8px 0 0;color:#ecd9d2}.visit .btn{background:var(--gold);border-color:var(--gold);color:#2a1018;margin:6px 8px 0 0}.visit .btn:hover{background:transparent;color:var(--cream)}
+.rgrid{display:grid;gap:18px}@media(min-width:760px){.rgrid{grid-template-columns:repeat(3,1fr)}}
+.rev{position:relative;border:1px solid #dcc9a6;padding:26px 22px 20px;background:#fffaf1}.rev q{display:block;quotes:none;font:italic 500 1.3rem/1.35 var(--head)}.rev small{display:block;margin-top:12px;color:var(--mute)}
+.rev em{position:absolute;top:-10px;left:18px;background:var(--cream);border:1px solid #dcc9a6;font:500 .72rem var(--body);padding:0 10px;font-style:normal;color:var(--mute)}
+footer{background:#1c0a12;color:#d9c7bf;padding:42px 0 96px;font-size:.93rem}footer .wrap{display:grid;gap:22px}@media(min-width:760px){footer .wrap{grid-template-columns:2fr 1fr 1fr}}
+footer b{display:block;color:#e6c98c;font:700 1.3rem var(--head);margin-bottom:6px}footer a{display:block;text-decoration:none;padding:2px 0}footer a:hover{color:#e6c98c}
+.fab{position:fixed;right:16px;bottom:16px;z-index:9;background:#1fa855;color:#fff;text-decoration:none;font-weight:500;padding:13px 20px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="demo"><span>Demo site by Jatin Kun Web Services</span><a href="../index.html#work">Back to portfolio</a></div>
+<header class="nav"><div class="wrap in">
+<a class="logo" href="#top" aria-label="Rangoli Boutique home">Rangoli<small>BOUTIQUE</small></a>
+<button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu">&#9776;</button>
+<ul class="menu" id="menu"><li><a href="#new">New designs</a></li><li><a href="#why">Our promise</a></li><li><a href="#visit">Visit</a></li><li><a href="#reviews">Reviews</a></li><li><a class="btn sm" href="https://wa.me/919418760811?text=Hi%20Rangoli%20Boutique%2C%20I%20would%20like%20to%20know%20more.">Message us</a></li></ul>
+</div></header>
+
+<main id="top">
+<section class="hero" style="padding:0"><div class="wrap">
+<div><h1>Suits and sarees, stitched for you.</h1>
+<p>New festive designs every week. Pick one you like and message us for size and delivery.</p>
+<div class="cta"><a class="btn" href="#new">See new designs</a><a class="btn out" href="https://wa.me/919418760811?text=Hi%20Rangoli%20Boutique%2C%20I%20want%20a%20custom%20stitched%20outfit.">Get a custom outfit</a></div></div>
+<div class="arch"><svg viewBox="0 0 380 440" role="img" aria-label="Illustration of an embroidered festive lehenga on a hanger">
+<defs><radialGradient id="hg" cx="50%" cy="40%" r="70%"><stop offset="0" stop-color="#8f2448"/><stop offset="1" stop-color="#4a0b22"/></radialGradient><pattern id="hp" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="2.2" fill="#d9b86c"/><path d="M12 3v4M12 17v4M3 12h4M17 12h4" stroke="#d9b86c" stroke-width="1"/></pattern></defs>
+<rect width="380" height="440" fill="url(#hg)"/><g fill="none" stroke="#d9b86c" opacity=".35"><circle cx="190" cy="250" r="150"/><circle cx="190" cy="250" r="120"/><circle cx="190" cy="250" r="90"/></g>
+<path d="M190 54v22M190 76l-70 36h140z" fill="none" stroke="#d9b86c" stroke-width="3"/><circle cx="190" cy="50" r="6" fill="none" stroke="#d9b86c" stroke-width="3"/>
+<path d="M142 112h96l8 74h-112z" fill="#e8c27a"/><path d="M142 112h96l8 74h-112z" fill="url(#hp)"/><path d="M168 112q22 26 44 0" fill="#4a0b22"/>
+<path d="M134 186h112l108 214H26z" fill="#f4e3c4"/><path d="M134 186h112l108 214H26z" fill="url(#hp)" opacity=".8"/><path d="M62 360h256M80 326h220" stroke="#b08d4f" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"/><path d="M26 400h328" stroke="#b08d4f" stroke-width="10"/></svg></div>
+</div></section>
+
+<section id="new"><div class="wrap">
+<div class="sh"><h2>New designs</h2><div class="orn"><i></i>&#10022;<i></i></div><p>Browse by type, then tap Enquire to message us about the piece. Prices are shown for this demo.</p></div>
+<div class="tools"><div class="chipsrow" id="chips" role="group" aria-label="Filter by category"></div>
+<label>Sort <select id="sort" aria-label="Sort products"><option value="">Featured</option><option value="a">Price: low to high</option><option value="d">Price: high to low</option></select></label></div>
+<div class="grid" id="grid" aria-live="polite"></div>
+</div></section>
+
+<section id="why" class="feat"><div class="wrap"><div class="fgrid">
+<div><svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#b08d4f" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="margin:auto"><path d="M6 30l30-18M6 14l30 18"/><circle cx="8" cy="22" r="4"/><circle cx="36" cy="22" r="4"/></svg><h3>Stitched to fit</h3><p>Share your measurements and we will stitch the outfit for you.</p></div>
+<div><svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#b08d4f" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="margin:auto"><path d="M22 6l4 10 10 1-8 7 3 10-9-6-9 6 3-10-8-7 10-1z"/></svg><h3>New every week</h3><p>Fresh festive designs arrive regularly. Ask what is new.</p></div>
+<div><svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#b08d4f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin:auto"><path d="M8 10h28v18H20l-8 7v-7H8z"/></svg><h3>Order on WhatsApp</h3><p>Message us with a design, size and delivery place. We reply with details.</p></div>
+</div></div></section>
+
+<section id="visit" class="visit"><div class="wrap box">
+<div><h2>Visit the boutique</h2><p>Rangoli Boutique, Solan Bazaar</p><p>Open daily, 10:30 AM to 8:30 PM</p></div>
+<div><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Solan+Bazaar+Himachal+Pradesh">Open in Google Maps</a><a class="btn" href="https://wa.me/919418760811?text=Hi%20Rangoli%20Boutique%2C%20I%20plan%20to%20visit.">WhatsApp us</a></div>
+</div></section>
+
+<section id="reviews"><div class="wrap">
+<div class="sh"><h2>What customers say</h2><div class="orn"><i></i>&#10022;<i></i></div><p>Sample reviews for this demo. Real customer reviews go here.</p></div>
+<div class="rgrid">
+<div class="rev"><em>Sample review</em><q>The fitting was perfect and it arrived on time.</q><small>Customer, Solan</small></div>
+<div class="rev"><em>Sample review</em><q>Easy to choose and order on WhatsApp.</q><small>Customer, Shimla</small></div>
+<div class="rev"><em>Sample review</em><q>Lovely festive colours and neat stitching.</q><small>Customer, Parwanoo</small></div>
+</div></div></section>
+</main>
+
+<footer><div class="wrap"><div><b>Rangoli Boutique</b>Suits, sarees and festive wear, stitched for you.<br><span style="opacity:.7">Demo concept for portfolio. Not a real boutique. Designs and prices are placeholders.</span></div>
+<div><b>Shop</b><a href="#new">New designs</a><a href="#why">Our promise</a><a href="#reviews">Reviews</a></div>
+<div><b>Contact</b><a href="https://wa.me/919418760811">WhatsApp</a><a href="#visit">Visit us</a><a href="../index.html#work">Back to portfolio</a></div></div></footer>
+<a class="fab" href="https://wa.me/919418760811?text=Hi%2C%20I%20saw%20your%20Rangoli%20Boutique%20demo%20and%20want%20a%20website%20like%20this" aria-label="Chat on WhatsApp">WhatsApp</a>
+
+<script>
+var WA="919418760811",$=function(i){return document.getElementById(i)};
+/* name, category, price, body colour, trim colour, shape */
+var P=[["Maroon Anarkali","Anarkali",2400,"#7b1e3a","#e8c27a","fl"],["Sage Kurti Set","Kurti sets",1800,"#6f8f66","#f4e3c4","ku"],["Festive Lehenga","Lehengas",5500,"#b8860b","#7b1e3a","le"],["Indigo Palazzo Set","Kurti sets",2100,"#27407e","#e8c27a","ku"],["Peach Suit","Suits",2000,"#d9775a","#fff0e0","fl"],["Black Gold Saree","Sarees",3200,"#1c1c1c","#c9a24d","sa"]];
+function art(p,i){var b=p[3],t=p[4],s=p[5],id="p"+i,g="";
+var hang='<path d="M100 22v14M100 36l-48 26h96z" fill="none" stroke="#b08d4f" stroke-width="2.5"/><circle cx="100" cy="19" r="4" fill="none" stroke="#b08d4f" stroke-width="2.5"/>';
+if(s=="fl")g='<path d="M76 62h48l6 66 40 100H30l40-100z" fill="'+b+'"/><path d="M76 62h48l6 66 40 100H30l40-100z" fill="url(#'+id+')"/><path d="M84 62q16 20 32 0" fill="'+t+'"/><path d="M70 128h60" stroke="'+t+'" stroke-width="3"/><path d="M30 228h140" stroke="'+t+'" stroke-width="6"/>';
+if(s=="ku")g='<path d="M78 62h44l8 20 6 96H64l6-96z" fill="'+b+'"/><path d="M78 62h44l8 20 6 96H64l6-96z" fill="url(#'+id+')"/><path d="M86 62q14 18 28 0" fill="'+t+'"/><path d="M64 178h72l32 54h-52l-16-40-16 40H32z" fill="'+t+'" opacity=".9"/><path d="M100 80v60" stroke="'+t+'" stroke-width="3"/>';
+if(s=="le")g='<path d="M80 62h40l4 48H76z" fill="'+t+'"/><path d="M76 110h48l56 120H20z" fill="'+b+'"/><path d="M76 110h48l56 120H20z" fill="url(#'+id+')"/><path d="M74 110h52" stroke="'+t+'" stroke-width="5"/><path d="M20 230h160" stroke="'+t+'" stroke-width="6"/>';
+if(s=="sa")g='<path d="M80 62h40l4 40H76z" fill="'+t+'"/><path d="M76 102h48l8 128H68z" fill="'+b+'"/><path d="M76 102h48l8 128H68z" fill="url(#'+id+')"/><path d="M118 62l32 14-14 154h-30l8-120z" fill="'+t+'" opacity=".92"/><path d="M60 230h96" stroke="'+t+'" stroke-width="6"/>';
+return'<svg viewBox="0 0 200 250" role="img" aria-label="'+p[0]+' illustration"><defs><linearGradient id="bg'+i+'" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf4e9"/><stop offset="1" stop-color="#ead8bb"/></linearGradient><pattern id="'+id+'" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="1.6" fill="'+t+'" opacity=".75"/></pattern></defs><rect width="200" height="250" fill="url(#bg'+i+')"/>'+hang+g+'</svg>'}
+var cat="All",sort="";
+function chips(){var c=["All"];P.forEach(function(p){if(c.indexOf(p[1])<0)c.push(p[1])});
+$("chips").innerHTML=c.map(function(x){return'<button class="chip" aria-pressed="'+(x==cat)+'" data-c="'+x+'">'+x+'</button>'}).join("")}
+function grid(){var l=P.map(function(p,i){return{p:p,i:i}}).filter(function(o){return cat=="All"||o.p[1]==cat});
+if(sort)l.sort(function(a,b){return sort=="a"?a.p[2]-b.p[2]:b.p[2]-a.p[2]});
+$("grid").innerHTML=l.length?l.map(function(o){var p=o.p;return'<article class="prod"><div class="img">'+art(p,o.i)+'</div><div class="cat">'+p[1].toUpperCase()+'</div><h3>'+p[0]+'</h3><div class="price">&#8377;'+p[2].toLocaleString("en-IN")+'</div><a class="btn out sm" href="https://wa.me/'+WA+'?text='+encodeURIComponent("Hi Rangoli Boutique, I am interested in: "+p[0])+'">Enquire</a></article>'}).join(""):'<p class="empty">No designs in this category yet.</p>'}
+$("chips").onclick=function(e){var c=e.target.dataset.c;if(c){cat=c;chips();grid()}};
+$("sort").onchange=function(){sort=this.value;grid()};
+var burger=$("burger"),menu=$("menu");
+burger.onclick=function(){var o=menu.classList.toggle("open");burger.setAttribute("aria-expanded",o);burger.setAttribute("aria-label",o?"Close menu":"Open menu")};
+menu.onclick=function(e){if(e.target.tagName=="A"){menu.classList.remove("open");burger.setAttribute("aria-expanded","false")}};
+chips();grid();
+</script>
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jatin | Website Designer in Solan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Mrs+Saint+Delafield&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d0720;--nav:#0f0826;--a:#05061a;--b:#4b0f8f;--purple:#7a0fd6;--ink:#fff;--muted:#a99fc4;--line:#2a1b4d;color-scheme:dark;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html{scroll-padding-top:calc(90px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Poppins",system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--nav);z-index:10}
+a{color:inherit}
+:focus-visible{outline:3px solid #b57bff;outline-offset:3px}
+h1,h2,h3{margin:0;line-height:1.15}
+.wrap{max-width:960px;margin:0 auto;padding:0 22px}
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--nav);border-bottom:1px solid var(--line)}
+nav{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0}
+.logo{font-family:"Mrs Saint Delafield","Poppins",cursive;font-size:2.6rem;line-height:1;text-decoration:none}
+nav ul{display:flex;gap:16px;list-style:none;margin:0;padding:0;font-size:.95rem;font-weight:500}
+nav ul a{text-decoration:none}
+nav ul a:hover{color:#c9a2ff}
+section{padding:64px 0}
+#home{padding-top:56px}
+h1{font-size:clamp(2.3rem,8vw,4rem);font-weight:700;letter-spacing:-.02em;max-width:15ch}
+h2{font-size:clamp(1.9rem,6vw,2.7rem);font-weight:700;margin-bottom:12px}
+.lead{color:var(--muted);max-width:52ch;margin:0 0 28px}
+#home p{color:var(--muted);max-width:50ch;margin:18px 0 26px}
+.chip{display:inline-block;border:1px solid var(--purple);border-radius:999px;padding:5px 14px;font-size:.85rem;font-weight:500;margin-bottom:18px}
+.btn{display:inline-block;background:#fff;color:#0d0720;font-weight:600;text-decoration:none;padding:13px 24px;border-radius:999px;margin:0 8px 10px 0}
+.btn.alt{background:transparent;color:#fff;border:2px solid var(--purple)}
+.cards{display:grid;gap:22px}
+.card{background:linear-gradient(90deg,var(--a) 0%,var(--b) 60%,var(--a) 100%);border-top:4px solid var(--purple);border-radius:20px;padding:26px 22px;display:flex;gap:18px;align-items:center}
+.card h3{font-size:1.25rem;font-weight:600;margin-bottom:8px}
+.card p{margin:0 0 12px;color:#c9c0e0;font-size:.95rem}
+.card a{font-weight:600;font-size:.9rem;text-decoration:none;border-bottom:1px solid #fff}
+.orb{flex:none;width:46px;height:46px;border-radius:50%}
+.o1{background:radial-gradient(circle at 35% 30%,#d9b8ff,#6a2fd1 70%)}
+.o2{background:radial-gradient(circle at 35% 30%,#ffd1e6,#e0539a 70%)}
+.o3{background:radial-gradient(circle at 35% 30%,#c8f1ff,#2f7ad1 70%)}
+.o4{background:radial-gradient(circle at 35% 30%,#fff1c2,#e0a030 70%)}
+.price{font-size:1.8rem;font-weight:700;display:block;margin:2px 0 6px}
+.about{display:grid;gap:26px}
+.about p{margin:0 0 14px;color:#d8d0ec;max-width:56ch}
+.facts{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.facts li{background:var(--nav);border:1px solid var(--line);border-radius:14px;padding:14px 18px}
+.facts strong{display:block;font-weight:600}
+.facts span{color:var(--muted);font-size:.92rem}
+.skills{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:18px 0 0;list-style:none}
+.skills li{border:1px solid var(--purple);border-radius:999px;padding:6px 14px;font-size:.88rem}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:16px}
+.steps li{counter-increment:s;display:flex;gap:14px;align-items:flex-start;color:#d8d0ec}
+.steps li::before{content:counter(s);flex:none;width:34px;height:34px;border-radius:50%;background:var(--purple);font-weight:700;display:grid;place-items:center}
+#contact{background:var(--nav);border-top:1px solid var(--line);text-align:center}
+#contact .lead{margin:0 auto 24px}
+.num{font-size:1.25rem;font-weight:500;text-decoration:none;display:inline-block;margin-bottom:30px}
+.social{display:flex;justify-content:center;gap:22px;margin-bottom:10px}
+.social a{width:64px;height:64px;border-radius:50%;background:#2a1b4d;border:2px solid #4b2d8a;display:grid;place-items:center}
+.social a:hover{border-color:#b57bff}
+.social svg{width:30px;height:30px}
+footer{border-top:1px solid var(--line);margin-top:44px;padding:26px 0 34px;color:var(--muted);font-size:.95rem}
+@media(min-width:760px){.cards.two{grid-template-columns:1fr 1fr}.cards.three{grid-template-columns:repeat(3,1fr)}.about{grid-template-columns:1.3fr 1fr}nav ul{gap:28px}}
+.demo-btn{display:block;text-align:center;background:#ffd23f;color:#0d0720;font-weight:700;font-size:1.05rem;text-decoration:none;padding:13px 20px;border-radius:999px;margin:14px 0 10px;box-shadow:0 0 0 3px #fff,0 6px 18px rgba(255,210,63,.35);border:0}
+.demo-btn:hover{background:#fff}
+.card a.more{display:inline-block;font-size:.88rem;font-weight:500;color:#c9c0e0;border-bottom:1px solid #c9c0e0}
+.card a.demo-btn{border-bottom:0;font-size:1.05rem}
+.plans{display:grid;gap:22px;align-items:start}
+.plan{background:linear-gradient(180deg,var(--a) 0%,#2a0a55 100%);border-top:4px solid var(--purple);border-radius:20px;padding:26px 22px}
+.plan.star{border-top-color:#ffd23f}
+.plan h3{font-size:1.3rem;font-weight:600;margin-bottom:12px}
+.plan h4{font-size:.95rem;font-weight:600;margin:18px 0 6px;color:#fff}
+.plan .for{color:var(--muted);font-size:.93rem;margin:0}
+.plan ul{margin:0;padding-left:20px;color:#d8d0ec;font-size:.93rem}
+.plan li{margin:3px 0}
+.plan .no ul{color:var(--muted)}
+.fee{display:flex;gap:10px;margin-bottom:12px}
+.fee div{flex:1;background:rgba(255,255,255,.07);border-radius:12px;padding:10px 12px;font-size:.78rem;color:var(--muted)}
+.fee strong{display:block;color:#fff;font-size:1.45rem;font-weight:700}
+details{background:var(--nav);border:1px solid var(--line);border-radius:14px;margin:10px 0}
+summary{cursor:pointer;padding:14px 18px;font-weight:600}
+details .body{padding:0 18px 14px;color:#d8d0ec;font-size:.95rem}
+details ul{margin:6px 0;padding-left:20px}
+details p{margin:8px 0}
+@media(min-width:760px){.plans{grid-template-columns:repeat(3,1fr)}}
+body{overflow-x:clip}
+.plan ul{list-style:none;padding-left:0;font-size:.95rem}
+.plan li{position:relative;padding-left:32px;margin:8px 0;line-height:1.45}
+.plan li::before{content:"\2713";position:absolute;left:0;top:0;width:22px;height:22px;border-radius:50%;background:rgba(61,220,132,.15);color:#3ddc84;font-weight:700;font-size:.85rem;display:grid;place-items:center;line-height:1}
+.plan .no ul{color:var(--muted)}
+.plan .no li::before{content:"\2715";background:rgba(255,107,107,.15);color:#ff6b6b}
+@media(max-width:759px){
+nav{gap:6px}
+.logo{font-size:2.1rem}
+nav ul{gap:12px;font-size:.85rem}
+nav ul li:first-child{display:none}
+.wrap{padding:0 16px}
+.fee strong{font-size:1.25rem}
+}
+.switch{position:relative;display:flex;max-width:520px;margin:0 auto 10px;background:var(--nav);border:2px solid var(--purple);border-radius:999px;padding:4px}
+.switch .thumb{position:absolute;top:4px;bottom:4px;left:4px;width:calc((100% - 8px)/3);background:#ffd23f;border-radius:999px;transition:transform .3s ease}
+.switch[data-view="m"] .thumb{transform:translateX(100%)}
+.switch[data-view="a"] .thumb{transform:translateX(200%)}
+.switch button{position:relative;flex:1;background:none;border:0;color:#fff;font:600 .95rem "Poppins",system-ui,sans-serif;line-height:1.25;padding:9px 4px;display:flex;flex-direction:column;align-items:center;cursor:pointer;border-radius:999px;transition:color .3s}
+.switch button[aria-selected="true"]{color:#0d0720}
+.swnote{text-align:center;color:var(--muted);font-size:.92rem;margin:0 0 22px}
+.plans[data-view="b"] .vl,.plans[data-view="b"] .vm,.plans[data-view="b"] .va,.plans[data-view="m"] .vb,.plans[data-view="m"] .va,.plans[data-view="a"] .vb,.plans[data-view="a"] .vm{display:none}
+.switch small{font-weight:500;font-size:.68rem;opacity:.85}
+.sv{display:block;margin-top:4px;color:#3ddc84;font-weight:600}
+.fee div{font-size:.9rem}
+.fee strong{font-size:1.9rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><nav>
+<a class="logo" href="#home" aria-label="Jatin, home">Jatin</a>
+<ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#work">Work</a></li><li><a href="#pricing">Plans</a></li><li><a href="#contact">Contact</a></li></ul>
+</nav></div></header>
+
+<main class="wrap">
+<section id="home">
+<span class="chip">Website building from ₹1,999</span>
+<h1>A simple website for your shop.</h1>
+<p>I build clean one-page sites and simple online stores for local shops in Solan, so customers can find your products, timings and location, and message you on WhatsApp.</p>
+<a class="btn" href="https://wa.me/919418760811?text=Hi%20Jatin%2C%20I%20want%20a%20website%20for%20my%20shop">Message me on WhatsApp</a>
+<a class="btn alt" href="mailto:jatinkun15@gmail.com?subject=Website%20enquiry&body=Hi%20Jatin%2C%0AMy%20shop%20name%3A%20%0AWhat%20I%20need%3A%20">Email me</a>
+<a class="btn alt" href="#work">See samples</a>
+</section>
+
+<section id="about">
+<h2>About</h2>
+<div class="about">
+<div>
+<p>Hi, I'm Jatin, a student from Solan. I design fast, easy-to-use websites for local businesses, from one-page sites to small online stores.</p>
+<p>I'm just starting out, so you get my full attention, quick replies and a fair price. Tell me about your shop and I'll show you what your website could look like.</p>
+<ul class="skills"><li>Mobile-first design</li><li>Online stores</li><li>WhatsApp ordering</li><li>Fast loading pages</li></ul>
+</div>
+<ul class="facts">
+<li><strong>Based in Solan</strong><span>Working with local shops and businesses.</span></li>
+<li><strong>Replies on WhatsApp</strong><span>Message anytime, I answer the same day.</span></li>
+<li><strong>Preview before you pay</strong><span>You see the design first and pay half to start.</span></li>
+</ul>
+</div>
+</section>
+
+<section id="work">
+<h2>Sample Work</h2>
+<p class="lead">Concept projects I designed to show what your site could look like.</p>
+<div class="cards two">
+<article class="card"><div class="orb o1"></div><div><h3>Chai &amp; Co. Café</h3><p>Menu, opening hours, map and an order-on-WhatsApp button.</p><a class="demo-btn" href="demos/chai-cafe.html">Open live demo</a><a class="more" href="#contact">Get one like this</a></div></article>
+<article class="card"><div class="orb o3"></div><div><h3>BrightPath Tuition</h3><p>Subjects, batch timings, fees and a free trial class sign-up.</p><a class="demo-btn" href="demos/brightpath-tuition.html">Open live demo</a><a class="more" href="#contact">Get one like this</a></div></article>
+<article class="card"><div class="orb o2"></div><div><h3>Rangoli Boutique</h3><p>Photo gallery of new designs with a quick enquiry button.</p><a class="demo-btn" href="demos/rangoli-boutique.html">Open live demo</a><a class="more" href="#contact">Get one like this</a></div></article>
+<article class="card"><div class="orb o4"></div><div><h3>Solan Street Store</h3><p>Streetwear-style online store with product grid, sold-out tags, cart and orders via WhatsApp or UPI.</p><a class="demo-btn" href="demos/solan-street-store.html">Open live demo</a><a class="more" href="#contact">Get one like this</a></div></article>
+</div>
+</section>
+
+<section id="pricing"><h2>Website development &amp; management plans</h2><p class="lead"><strong>Jatin Kun Web Services.</strong> All plans include website development, hosting, domain renewal, and basic website maintenance according to the selected plan.</p><div class="switch" data-view="b" role="tablist" aria-label="Choose what to see"><span class="thumb"></span><button type="button" role="tab" aria-selected="true" data-v="b">One-time<small>pay once</small></button><button type="button" role="tab" aria-selected="false" data-v="m">Monthly<small>pay monthly</small></button><button type="button" role="tab" aria-selected="false" data-v="a">Annual<small>2 months free</small></button></div>
+<p class="swnote" id="swnote">Pay once to get your website built.</p>
+<div class="plans" id="plans" data-view="b"><article class="plan"><h3>1. Basic website</h3><div class="fee"><div class="vb"><strong>₹1,999</strong>one-time building fee</div><div class="vm"><strong>₹799</strong>per month management</div><div class="va"><strong>₹7,990</strong>per year (pay 10 months, get 12)<span class="sv">Save ₹1,598 vs ₹9,588</span></div></div><p class="for">Best for small shops, cafes, salons, and personal businesses.</p><div class="vb"><h4>Included in website building</h4><ul><li>1-page professional website</li><li>Mobile-friendly design</li><li>Business name, description, and contact information</li><li>WhatsApp contact button</li><li>Google Maps location integration (if applicable)</li><li>Basic SEO setup</li><li>2 rounds of revisions before launch</li></ul></div><div class="vl"><h4>Included in monthly management</h4><ul><li>Website hosting</li><li>Renewal of 1 standard .in domain</li><li>Up to 2 minor content updates per month</li><li>Basic technical maintenance</li><li>SSL/HTTPS where supported by the hosting provider</li></ul></div><h4>Not included</h4><div class="no"><ul><li>Ecommerce or online shopping functionality</li><li>Additional website pages</li><li>Logo or branding design</li><li>Paid advertisements</li><li>Major redesigns</li><li>Paid third-party services beyond the included domain and hosting allowance</li></ul></div></article><article class="plan star"><h3>2. Business website</h3><div class="fee"><div class="vb"><strong>₹4,999</strong>one-time building fee</div><div class="vm"><strong>₹1,499</strong>per month management</div><div class="va"><strong>₹14,990</strong>per year (pay 10 months, get 12)<span class="sv">Save ₹2,998 vs ₹17,988</span></div></div><p class="for">Best for established businesses that need a professional multi-page website.</p><div class="vb"><h4>Included in website building</h4><ul><li>Up to 5 website pages</li><li>Custom responsive design</li><li>Home, About, Services, Contact, and one additional page</li><li>WhatsApp integration</li><li>Contact form</li><li>Google Maps integration (if applicable)</li><li>Basic SEO setup</li><li>2 rounds of revisions before launch</li></ul></div><div class="vl"><h4>Included in monthly management</h4><ul><li>Website hosting</li><li>Renewal of 1 standard .in domain</li><li>Up to 5 minor content updates per month</li><li>Basic technical maintenance</li><li>Monthly backup where supported</li><li>SSL/HTTPS where supported by the hosting provider</li></ul></div><h4>Not included</h4><div class="no"><ul><li>Ecommerce functionality</li><li>Additional pages beyond the agreed scope</li><li>Logo or branding design</li><li>Major redesigns</li><li>Paid advertising or SEO ranking campaigns</li><li>Premium themes, plugins, or third-party services beyond the included allowance</li></ul></div></article><article class="plan"><h3>3. Ecommerce website: self-service store</h3><div class="fee"><div class="vb"><strong>₹8,999</strong>one-time building fee</div><div class="vm"><strong>₹2,999</strong>per month management</div><div class="va"><strong>₹29,990</strong>per year (pay 10 months, get 12)<span class="sv">Save ₹5,998 vs ₹35,988</span></div></div><p class="for">Best for boutiques, clothing shops, and small businesses selling products online.</p><div class="vb"><h4>Included in website building</h4><ul><li>Ecommerce website</li><li>Responsive design</li><li>Product catalog</li><li>Shopping cart</li><li>Checkout setup</li><li>Order notification setup</li><li>WhatsApp integration</li><li>Basic SEO setup</li><li>Initial upload of up to 20 products</li><li>Owner self-service dashboard</li><li>Secure owner login</li><li>2 rounds of revisions before launch</li></ul><h4>Included in the owner dashboard</h4><ul><li>Add new products</li><li>Edit product names and descriptions</li><li>Upload product images</li><li>Change product prices</li><li>Update product availability and stock</li><li>Delete products</li><li>Publish or hide products</li><li>Manage product listings independently</li></ul></div><div class="vl"><h4>Included in monthly management</h4><ul><li>Website hosting</li><li>Renewal of 1 standard .in domain</li><li>Basic technical maintenance</li><li>Monthly backup where supported</li><li>SSL/HTTPS where supported</li><li>Order system monitoring</li><li>Dashboard technical support</li></ul><h4>Product management</h4><ul><li>The store owner receives access to a self-service dashboard.</li><li>The owner is responsible for managing their own product listings, including product names, prices, images, descriptions, and stock availability.</li><li>Jatin provides technical maintenance and support for the dashboard within the monthly management plan.</li></ul></div><h4>Not included</h4><div class="no"><ul><li>Unlimited custom development</li><li>Custom dashboard redesign</li><li>Payment gateway transaction charges</li><li>Shipping or courier charges</li><li>Paid advertisements</li><li>Major redesigns</li><li>ERP or accounting integrations</li><li>Premium plugins, themes, or third-party services beyond the included allowance</li></ul></div></article></div><h2 style="margin-top:56px">General terms &amp; conditions</h2><details><summary>1. Payment terms</summary><div class="body"><ul><li>The website building fee is a one-time charge.</li><li>50% of the building fee is payable before development begins.</li><li>The remaining 50% is payable before the website goes live.</li><li>Monthly management fees are payable in advance.</li><li>Work may be paused if payments are overdue.</li></ul></div></details><details><summary>2. Domain and hosting</summary><div class="body"><ul><li>Monthly plans include hosting and renewal of one standard .in domain, within the stated plan limits.</li><li>The domain will be registered in the client’s name wherever supported by the registrar.</li><li>Premium domains, additional domains, hosting upgrades, or third-party costs exceeding the included allowance will be quoted separately and require client approval.</li><li>Domain renewal is included only while the monthly management subscription remains active and payments are current.</li><li>If the subscription is cancelled, the client is responsible for arranging and paying for future domain renewal and hosting.</li><li>Domain availability is not guaranteed until registration is completed.</li></ul></div></details><details><summary>3. Revisions and additional work</summary><div class="body"><ul><li>Each website building plan includes 2 rounds of revisions before launch.</li><li>A minor update means a text correction, price change, or replacement of an existing image without changing the page layout.</li><li>Minor monthly updates are limited to the quantity stated in the selected plan.</li><li>Unused monthly updates do not carry forward.</li><li>Additional pages, major layout changes, new functionality, or work outside the agreed scope will be quoted separately before work begins.</li></ul></div></details><details><summary>4. Client responsibilities</summary><div class="body"><p>The client must provide:</p><ul><li>Accurate business information</li><li>Images and content they have permission to use</li><li>Product names, prices, descriptions, and availability</li><li>Required business documents for payment gateway applications, if applicable</li><li>Timely feedback and approvals</li></ul><p>Delays in receiving content or approvals may extend the delivery timeline.</p></div></details><details><summary>5. Ecommerce and payment processing</summary><div class="body"><ul><li>Payment gateway accounts must be approved by the relevant provider.</
